@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Introduction</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --rose:   #c9566b;
+      --blush:  #f7e8ec;
+      --sakura: #f4c6d0;
+      --cream:  #fdf8f4;
+      --bark:   #3b2a2e;
+      --muted:  #9c8085;
+      --white:  #ffffff;
+    }
+
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: var(--cream);
+      font-family: 'Jost', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 48px 32px;
+      background:
+        radial-gradient(ellipse 70% 60% at 10% 20%, #fce4ec 0%, transparent 55%),
+        radial-gradient(ellipse 50% 50% at 90% 80%, #ffecd2 0%, transparent 50%),
+        var(--cream);
+    }
+
+    nav {
+      margin-bottom: 36px;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    nav a {
+      text-decoration: none;
+      background-color: var(--rose);
+      color: var(--white);
+      padding: 10px 24px;
+      border-radius: 100px;
+      font-size: 13px;
+      font-family: 'Jost', sans-serif;
+      font-weight: 400;
+      letter-spacing: 0.06em;
+      transition: background 0.25s, transform 0.25s;
+      box-shadow: 0 4px 12px rgba(201,86,107,0.25);
+    }
+
+    nav a:hover {
+      background-color: #a8404f;
+      transform: translateY(-2px);
+    }
+
+    .container {
+      display: flex;
+      align-items: center;
+      gap: 56px;
+      flex-wrap: wrap;
+      max-width: 1000px;
+      width: 100%;
+    }
+
+    /* IMAGE */
+    .img-wrap {
+      position: relative;
+      flex-shrink: 0;
+    }
+
+    .img-wrap::before {
+      content: '';
+      position: absolute;
+      inset: -10px;
+      border-radius: 32px;
+      background: var(--sakura);
+      opacity: 0.35;
+      z-index: 0;
+    }
+
+    .img-wrap img {
+      position: relative;
+      z-index: 1;
+      width: 340px;
+      height: 400px;
+      border-radius: 24px;
+      object-fit: cover;
+      box-shadow: 0 12px 40px rgba(59,42,46,0.14);
+      display: block;
+    }
+
+    /* TEXT */
+    .text {
+      flex: 1;
+      min-width: 260px;
+      animation: rise 0.8s ease both;
+    }
+
+    .eyebrow {
+      font-size: 10px;
+      letter-spacing: 0.4em;
+      text-transform: uppercase;
+      color: var(--rose);
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(38px, 5vw, 60px);
+      font-weight: 600;
+      color: var(--bark);
+      line-height: 1.05;
+      margin-bottom: 18px;
+    }
+
+    h1 em {
+      font-style: italic;
+      color: var(--rose);
+    }
+
+    .slogan {
+      font-size: 11px;
+      font-weight: 400;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    .divider {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .divider-line { width: 40px; height: 1px; background: var(--sakura); }
+    .divider-icon { color: var(--rose); font-size: 13px; }
+
+    .description {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 20px;
+      font-weight: 300;
+      color: #7a5a60;
+      line-height: 1.75;
+      margin-bottom: 28px;
+    }
+
+    .contact-block {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .contact {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      font-weight: 300;
+      color: var(--bark);
+      background: var(--blush);
+      border: 1px solid var(--sakura);
+      border-radius: 100px;
+      padding: 9px 18px;
+      width: fit-content;
+    }
+
+    .contact-icon { font-size: 15px; }
+
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(16px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <a href="intro.html">Introduction</a>
+    <a href="loc.html">Location</a>
+    <a href="home.html">Home</a>
+  </nav>
+
+  <div class="container">
+
+    <div class="img-wrap">
+      <img src="img/Screenshot 2026-05-09 at 12.33.46.png" alt="Our flower store">
+    </div>
+
+    <div class="text">
+      <p class="eyebrow">Welcome</p>
+      <h1>Our <em>Store</em></h1>
+      <p class="slogan">Flowers are people you love</p>
+      <div class="divider">
+        <span class="divider-line"></span>
+        <span class="divider-icon">✿</span>
+      </div>
+      <p class="description">
+        The perfect excuse to show you care.
+        Let your valentine know you dig them
+        with brand new flowers.
+      </p>
+      <div class="contact-block">
+        <span class="contact"><span class="contact-icon">📞</span> 99993385</span>
+        <span class="contact"><span class="contact-icon">📸</span> @flowers.mn</span>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>

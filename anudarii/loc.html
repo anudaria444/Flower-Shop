@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Flowers | Location</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+       nav {
+    margin-top: 24px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  nav a {
+    text-decoration: none;
+    background-color: var(--rose);
+    color: var(--white);
+    padding: 10px 24px;
+    border-radius: 100px;
+    font-size: 13px;
+    font-family: 'Jost', sans-serif;
+    font-weight: 400;
+    letter-spacing: 0.06em;
+    transition: background 0.25s, transform 0.25s;
+    box-shadow: 0 4px 12px rgba(201,86,107,0.25);
+  }
+
+  nav a:hover {
+    background-color: #a8404f;
+    transform: translateY(-2px);
+  }
+
+      :root {
+        --rose: #d76276;
+        --blush: #f9edf0;
+        --cream: #fffafb;
+        --olive: #6b6b3a;
+        --petal: #f2c4ce;
+        --dark: #2e1f23;
+      }
+
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      
+
+      body {
+        font-family: 'Jost', sans-serif;
+        background-color: var(--cream);
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 60px 20px;
+        overflow: hidden;
+        position: relative;
+      }
+      header {
+        text-align: center;
+        margin-bottom: 40px;
+        animation: fadeUp 0.8s ease both;
+      }
+
+      .eyebrow {
+        font-family: 'Jost', sans-serif;
+        font-weight: 300;
+        font-size: 11px;
+        letter-spacing: 0.35em;
+        text-transform: uppercase;
+        color: var(--rose);
+        margin-bottom: 14px;
+      }
+
+      h1 {
+        font-family: 'Playfair Display', serif;
+        font-size: 52px;
+        font-weight: 600;
+        color: var(--dark);
+        line-height: 1.1;
+        margin-bottom: 6px;
+      }
+
+      h1 em {
+        font-style: italic;
+        color: var(--olive);
+      }
+
+      .divider {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        margin: 18px auto;
+      }
+      .divider-line {
+        width: 50px;
+        height: 1px;
+        background: var(--petal);
+      }
+      .divider-flower {
+        font-size: 14px;
+        color: var(--rose);
+      }
+
+      .address {
+        font-family: 'Jost', sans-serif;
+        font-weight: 300;
+        font-size: 14px;
+        letter-spacing: 0.08em;
+        color: #9a7880;
+        line-height: 2;
+      }
+
+      .card {
+        background: white;
+        border-radius: 24px;
+        box-shadow:
+          0 2px 8px rgba(215,98,118,0.06),
+          0 20px 60px rgba(46,31,35,0.10);
+        overflow: hidden;
+        width: 100%;
+        max-width: 520px;
+        animation: fadeUp 0.8s 0.15s ease both;
+        position: relative;
+      }
+
+      .card-inner {
+        padding: 8px;
+      }
+
+      .card img {
+        width: 100%;
+        display: block;
+        border-radius: 18px;
+        object-fit: cover;
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        margin-top: 20px;
+        background: var(--blush);
+        border: 1px solid var(--petal);
+        border-radius: 100px;
+        padding: 8px 18px;
+        font-size: 12px;
+        font-weight: 400;
+        letter-spacing: 0.06em;
+        color: var(--rose);
+        animation: fadeUp 0.8s 0.3s ease both;
+      }
+      .badge span { font-size: 15px; }
+
+      @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(18px); }
+        to   { opacity: 1; transform: translateY(0); }
+      }
+    </style>
+</head>
+<body>
+  <header>
+      <nav>
+    <a href="intro.html">Introduction</a>
+    <a href="home.html">Home</a>
+    <a href="index.html">Contact Us</a>
+  </nav>
+</header>
+    <p class="eyebrow">Find Us</p>
+    <h1>Our <em>Location</em></h1>
+    <div class="divider">
+      <span class="divider-line"></span>
+      <span class="divider-flower">✿</span>
+      <span class="divider-line"></span>
+    </div>
+    <div class="address">
+      <p>Khan-Uul District, 2nd Khoroo</p>
+      <p>Bayan Mongol District</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="card">
+      <div class="card-inner">
+        <img src="img/Screenshot 2026-05-09 at 12.24.40.png" alt="Map Location">
+      </div>
+    </div>
+    <div style="text-align:center">
+      <div class="badge"><span>🌸</span> Come visit us</div>
+    </div>
+  </main>
+</body>
+</html>
